@@ -14,3 +14,7 @@ No pull request is needed for this. Hold back from merging only when Jon asks to
 
 - `docs/index.html` is the whole page (HTML, CSS and the background video script).
 - Check mobile changes at phone widths (320 to 430px) as well as desktop.
+
+## Expenses
+
+Log every A More Human Future expense as a new row in the [AMHF - Expenses](https://docs.google.com/spreadsheets/d/1pyyBxCY6RNqqR0eM2VCvAEpxSWzMCOdFd2pHq_rM2rA/edit) Google Sheet (in the AMHF Drive folder). That includes domains, hosting, state and IRS filings (the upcoming $275 Form 1023-EZ fee too), software and insurance. Fill in date, vendor, description, category, amount, who paid and whether they've been reimbursed. The total at the top updates on its own.
