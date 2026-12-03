@@ -1,6 +1,6 @@
 # amorehumanfuture.org
 
-Holding page for A More Human Future, served by GitHub Pages from the `docs/` folder of the default branch (`claude/happy-pasteur-dapleu`).
+Holding page for A More Human Future, served by GitHub Pages from the `docs/` folder of the default branch (`main`).
 
 - `docs/index.html` is the page
 - `docs/CNAME` sets the custom domain

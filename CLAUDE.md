@@ -17,4 +17,4 @@ No pull request is needed for this. Hold back from merging only when Jon asks to
 
 ## Expenses
 
-Log every A More Human Future expense as a new row in the [AMHF - Expenses](https://docs.google.com/spreadsheets/d/1pyyBxCY6RNqqR0eM2VCvAEpxSWzMCOdFd2pHq_rM2rA/edit) Google Sheet (in the AMHF Drive folder). That includes domains, hosting, state and IRS filings (the upcoming $275 Form 1023-EZ fee too), software and insurance. Fill in date, vendor, description, category, amount and who paid. The total at the top updates on its own.
+Log every A More Human Future expense as a new row in the [AMHF - Expenses](https://docs.google.com/spreadsheets/d/1pyyBxCY6RNqqR0eM2VCvAEpxSWzMCOdFd2pHq_rM2rA/edit) Google Sheet (in the AMHF Drive folder). That includes domains, hosting, state and IRS filings (the $275 Form 1023-EZ fee, paid Dec 3, 2026, is already logged), software and insurance. Fill in date, vendor, description, category, amount and who paid. The total at the top updates on its own.
