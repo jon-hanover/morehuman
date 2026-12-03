@@ -14,6 +14,7 @@ No pull request is needed for this. Hold back from merging only when Jon asks to
 
 - `docs/index.html` is the whole page (HTML, CSS and the background video script).
 - Check mobile changes at phone widths (320 to 430px) as well as desktop.
+- Program cards on the home page open in a new tab: give every `<a class="program">` `target="_blank" rel="noopener"`.
 
 ## Expenses
 
