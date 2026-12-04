@@ -16,6 +16,13 @@ No pull request is needed for this. Hold back from merging only when Jon asks to
 - Check mobile changes at phone widths (320 to 430px) as well as desktop.
 - Program cards on the home page open in a new tab: give every `<a class="program">` `target="_blank" rel="noopener"`.
 
+## Formation status
+
+- Articles filed with the Colorado SOS on Nov 20, 2026 (document 20268407617). EIN 43-3098602.
+- The organizational signature packet (board consent, bylaws, policies, Align the Future assignment) is fully signed by all three directors. Clarence Burton signed all five of his lines, including the Secretary certifications, on Dec 3, 2026. He did not confirm by email, so do not take a missing email from him as a missing signature.
+- Officers: Jon Hanover, President; Aaron Hoffman, Treasurer; Clarence Burton, Secretary. Consent Resolution 8 names Jon and Aaron as authorized signers on the Chase account.
+- Chase account: Jon and Aaron are opening it together in person at the Downing and Walnut branch (3657 N Downing St, Denver).
+
 ## Expenses
 
 Log every A More Human Future expense as a new row in the [AMHF - Expenses](https://docs.google.com/spreadsheets/d/1pyyBxCY6RNqqR0eM2VCvAEpxSWzMCOdFd2pHq_rM2rA/edit) Google Sheet (in the AMHF Drive folder). That includes domains, hosting, state and IRS filings (the upcoming $275 Form 1023-EZ fee too), software and insurance. Fill in date, vendor, description, category, amount and who paid. The total at the top updates on its own.
