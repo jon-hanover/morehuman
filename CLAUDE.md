@@ -19,6 +19,9 @@ No pull request is needed for this. Hold back from merging only when Jon asks to
 ## Formation status
 
 - Articles filed with the Colorado SOS on Nov 20, 2026 (document 20268407617). EIN 43-3098602.
+- Form 1023-EZ filed Dec 3, 2026 (Pay.gov tracking ID 288D79SP); IRS determination letter expected Jan to Feb 2027. Form 5768 (501(h) election) signed Dec 3.
+- Trade names "Align the Future" (document 20268487006) and "Dads for Sanity" (document 20268486990) registered with the Colorado SOS on Dec 7, 2026.
+- Colorado charitable registration 20263037769 filed Dec 7, 2026 and approved Dec 8, 2026. AMHF can now ask the public for donations in Colorado. Renewal and the annual financial statement are due May 15 each year. The SOS contact email on file is Jon's personal Gmail, so SOS notices land there, not in the Hawthorn inbox.
 - The organizational signature packet (board consent, bylaws, policies, Align the Future assignment) is fully signed by all three directors. Clarence Burton signed all five of his lines, including the Secretary certifications, on Dec 3, 2026. He did not confirm by email, so do not take a missing email from him as a missing signature.
 - Officers: Jon Hanover, President; Aaron Hoffman, Treasurer; Clarence Burton, Secretary. Consent Resolution 8 names Jon and Aaron as authorized signers on the Chase account.
 - Chase account: Jon and Aaron are opening it together in person at the Downing and Walnut branch (3657 N Downing St, Denver).
