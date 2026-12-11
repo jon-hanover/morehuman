@@ -24,7 +24,7 @@ No pull request is needed for this. Hold back from merging only when Jon asks to
 - Colorado charitable registration 20263037769 filed Dec 7, 2026 and approved Dec 8, 2026. AMHF can now ask the public for donations in Colorado. Renewal and the annual financial statement are due May 15 each year. The SOS contact email on file is Jon's personal Gmail, so SOS notices land there, not in the Hawthorn inbox.
 - The organizational signature packet (board consent, bylaws, policies, Align the Future assignment) is fully signed by all three directors. Clarence Burton signed all five of his lines, including the Secretary certifications, on Dec 3, 2026. He did not confirm by email, so do not take a missing email from him as a missing signature.
 - Officers: Jon Hanover, President; Aaron Hoffman, Treasurer; Clarence Burton, Secretary. Consent Resolution 8 names Jon and Aaron as authorized signers on the Chase account.
-- Chase account: Jon and Aaron are opening it together in person at the Downing and Walnut branch (3657 N Downing St, Denver).
+- Chase account: opened Dec 11, 2026 by Jon and Aaron in person at the Downing and Walnut branch (3657 N Downing St, Denver), with both as signers. It has no money in it yet. The plan is to wait for the IRS determination letter so donor-advised funds can make the first deposit; if the letter hasn't come by late January 2027, Jon funds it personally and AMHF reimburses him. Asana task due Jan 25, 2027 (Human Future project) tracks this, since an unfunded account can be closed.
 
 ## Expenses
 
